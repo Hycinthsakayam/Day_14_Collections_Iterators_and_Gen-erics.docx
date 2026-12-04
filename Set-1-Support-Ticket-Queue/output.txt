@@ -1,0 +1,76 @@
+SUPPORT TICKET QUEUE
+Input tickets: 30
+After duplicate removal: 26 (removed 4)
+Kept ticket numbers: 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127
+
+SORTED (priority desc, created asc, number asc)
+#113 P5 Latha    Account locked
+#108 P5 Gokul    Login issue
+#102 P5 Bala     Payment failed
+#123 P5 Vikram   Slow checkout
+#126 P5 Yamini   Refund status
+#116 P4 Omar     VPN issue
+#110 P4 Isha     Payment failed
+#107 P4 Farah    Cannot upload file
+#105 P4 Divya    Reset password
+#120 P4 Sara     Email not received
+#124 P4 Wafa     App crash
+#106 P3 Eshan    Refund status
+#111 P3 Jeeva    App is slow
+#115 P3 Nila     Cannot upload file
+#118 P3 Quinn    Page not loading
+#121 P3 Tara     Account locked
+#125 P3 Xavier   Order missing
+#103 P2 Asha     Login issue
+#104 P2 Charan   App is slow
+#112 P2 Kavi     Email not received
+#114 P2 Manoj    Refund status
+#117 P2 Priya    Printer offline
+#122 P2 Uma      VPN issue
+#109 P1 Hari     Printer offline
+#119 P1 Ravi     Payment failed
+#127 P1 Zara     Cannot upload file
+
+HEAP WORK ORDER
+#113 P5 Account locked
+#108 P5 Login issue
+#102 P5 Payment failed
+#123 P5 Slow checkout
+#126 P5 Refund status
+#116 P4 VPN issue
+#110 P4 Payment failed
+#107 P4 Cannot upload file
+#105 P4 Reset password
+#120 P4 Email not received
+#124 P4 App crash
+#106 P3 Refund status
+#111 P3 App is slow
+#115 P3 Cannot upload file
+#118 P3 Page not loading
+#121 P3 Account locked
+#125 P3 Order missing
+#103 P2 Login issue
+#104 P2 App is slow
+#112 P2 Email not received
+#114 P2 Refund status
+#117 P2 Printer offline
+#122 P2 VPN issue
+#109 P1 Printer offline
+#119 P1 Payment failed
+#127 P1 Cannot upload file
+
+TICKETS BY CATEGORY: {'Access': 5, 'Billing': 6, 'Communication': 2, 'Hardware': 2, 'Network': 2, 'Orders': 1, 'Performance': 3, 'Technical': 5}
+TICKETS BY USER: {'Asha': 1, 'Bala': 1, 'Charan': 1, 'Divya': 1, 'Eshan': 1, 'Farah': 1, 'Gokul': 1, 'Hari': 1, 'Isha': 1, 'Jeeva': 1, 'Kavi': 1, 'Latha': 1, 'Manoj': 1, 'Nila': 1, 'Omar': 1, 'Priya': 1, 'Quinn': 1, 'Ravi': 1, 'Sara': 1, 'Tara': 1, 'Uma': 1, 'Vikram': 1, 'Wafa': 1, 'Xavier': 1, 'Yamini': 1, 'Zara': 1}
+
+CUSTOM ITERATOR - UNRESOLVED TICKETS
+#113 -> Latha: Account locked
+#108 -> Gokul: Login issue
+#102 -> Bala: Payment failed
+#123 -> Vikram: Slow checkout
+#126 -> Yamini: Refund status
+#116 -> Omar: VPN issue
+#110 -> Isha: Payment failed
+#107 -> Farah: Cannot upload file
+#105 -> Divya: Reset password
+#120 -> Sara: Email not received
+#124 -> Wafa: App crash
