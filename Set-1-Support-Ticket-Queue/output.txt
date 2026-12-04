@@ -62,7 +62,7 @@ HEAP WORK ORDER
 TICKETS BY CATEGORY: {'Access': 5, 'Billing': 6, 'Communication': 2, 'Hardware': 2, 'Network': 2, 'Orders': 1, 'Performance': 3, 'Technical': 5}
 TICKETS BY USER: {'Asha': 1, 'Bala': 1, 'Charan': 1, 'Divya': 1, 'Eshan': 1, 'Farah': 1, 'Gokul': 1, 'Hari': 1, 'Isha': 1, 'Jeeva': 1, 'Kavi': 1, 'Latha': 1, 'Manoj': 1, 'Nila': 1, 'Omar': 1, 'Priya': 1, 'Quinn': 1, 'Ravi': 1, 'Sara': 1, 'Tara': 1, 'Uma': 1, 'Vikram': 1, 'Wafa': 1, 'Xavier': 1, 'Yamini': 1, 'Zara': 1}
 
-CUSTOM ITERATOR - UNRESOLVED TICKETS
+CUSTOM ITERATOR - HIGH-PRIORITY TICKETS
 #113 -> Latha: Account locked
 #108 -> Gokul: Login issue
 #102 -> Bala: Payment failed
