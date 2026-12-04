@@ -1,0 +1,32 @@
+RETAIL INVENTORY MANAGER
+Added SKU107, updated SKU102 stock to 47, removed SKU106
+LOW STOCK: SKU103(4), SKU105(7)
+
+SORTED PRODUCTS
+Electronics    9  Webcam
+Electronics    8  Wireless Mouse
+Electronics    4  USB-C Cable
+Furniture      6  Desk Chair
+Stationery    47  Notebook
+Stationery     7  Pen Set
+
+TOTAL_ORDERING DEMO: [StockRank(sku='SKU103', stock=4), StockRank(sku='SKU104', stock=6), StockRank(sku='SKU105', stock=7), StockRank(sku='SKU101', stock=8), StockRank(sku='SKU107', stock=9), StockRank(sku='SKU102', stock=47)]
+
+RECENT 10 STOCK MOVEMENTS
+- SKU103 received 10
+- SKU104 sold 1
+- SKU105 received 20
+- SKU101 sold 2
+- SKU107 received 4
+- SKU102 sold 1
+- SKU103 sold 2
+- SKU104 received 3
+- SKU105 sold 5
+- SKU107 sold 1
+
+GENERIC REPOSITORY: 6 products, 2 suppliers
+PRODUCT LOOKUP SKU103: USB-C Cable
+
+INTEGER CACHING DEMO
+100: a == b -> True, a is b -> True
+1000: c == d -> True, c is d -> True (implementation-dependent)
