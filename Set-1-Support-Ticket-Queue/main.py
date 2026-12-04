@@ -34,5 +34,5 @@ print('\nTICKETS BY CATEGORY:',dict(sorted(Counter(t.category for t in clean).it
 counts=defaultdict(int)
 for t in clean: counts[t.user]+=1
 print('TICKETS BY USER:',dict(sorted(counts.items())))
-print('\nCUSTOM ITERATOR - UNRESOLVED TICKETS')
+print('\nCUSTOM ITERATOR - HIGH-PRIORITY TICKETS')
 for t in TicketIterator([x for x in ordered if x.priority>=4]): print(f'#{t.number} -> {t.user}: {t.summary}')
