@@ -1,0 +1,40 @@
+COURSE WAITLIST
+Registrations received: 10; duplicates removed: 2; unique: 8
+
+FINAL ROSTER (score desc, registration time asc, learner ID asc)
+L103 Charan   score=95 registered=3
+L108 Hari     score=93 registered=10
+L101 Asha     score=91 registered=1
+L104 Divya    score=91 registered=5
+L102 Bala     score=88 registered=2
+L106 Farah    score=88 registered=7
+L105 Eshan    score=84 registered=6
+L107 Gokul    score=79 registered=9
+
+PROMOTION ORDER FROM HEAP
+Charan (L103)
+Hari (L108)
+Asha (L101)
+Divya (L104)
+Bala (L102)
+Farah (L106)
+Eshan (L105)
+Gokul (L107)
+
+COMPARATOR-STYLE ORDER: ['L103', 'L108', 'L101', 'L104', 'L102', 'L106', 'L105', 'L107']
+
+ELIGIBLE LEARNERS (LAZY GENERATOR)
+L103 Charan
+L101 Asha
+L104 Divya
+L106 Farah
+
+PREREQUISITE CHECKS
+L103: eligible=True, missing=[], other completed=['DB101']
+L108: eligible=False, missing=['CS100', 'PY101'], other completed=[]
+L101: eligible=True, missing=[], other completed=[]
+L104: eligible=True, missing=[], other completed=[]
+L102: eligible=False, missing=['CS100'], other completed=[]
+L106: eligible=True, missing=[], other completed=[]
+L105: eligible=False, missing=['PY101'], other completed=[]
+L107: eligible=False, missing=['CS100', 'PY101'], other completed=[]
